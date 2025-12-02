@@ -1,0 +1,11 @@
+<?php
+// Fonctions helpers de base
+
+function loadScreenshot($theme_slug)
+{
+    // Version ultra simple
+    return "/assets/theme/screenshot/" . $theme_slug . ".jpg";
+}
+
+// Autres fonctions...
+?>

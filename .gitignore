@@ -1,0 +1,37 @@
+# Laravel
+core/.env
+core/storage/logs/*.log
+core/storage/framework/views/*
+core/bootstrap/cache/*
+core/public/storage
+core/public/uploads
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Test files
+*.test
+*.spec
+
+# Logs
+*.log
+
+# Cache
+.cache/
