@@ -1,37 +1,41 @@
 # Laravel
 core/.env
-core/storage/logs/*.log
-core/storage/framework/views/*
-core/bootstrap/cache/*
+core/storage/logs/
+core/storage/framework/views/
+core/bootstrap/cache/
 core/public/storage
 core/public/uploads
+
+# Assets volumineux
+assets/tenant/seeder-files/all-media/*.zip
+assets/**/*.zip
+assets/**/*.tar.gz
+assets/**/*.rar
 
 # Node
 node_modules/
 npm-debug.log
-yarn-error.log
 
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
+# Secrets
+*.key
+*.pem
+*secret*
+*private*
+*password*
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Backup files
+# Scripts temporaires
+*.sh
 *.backup
 *.bak
-*.old
-
-# Test files
-*.test
-*.spec
 
 # Logs
 *.log
 
-# Cache
-.cache/
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+assets/tenant/seeder-files/all-media/*.zip
